@@ -381,3 +381,4 @@ h1, h2, .lead, .memorial p { text-wrap: pretty; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .hero { background: #1c2622; }
 }
+.hero-trust { color: var(--muted); font-size: .95rem; max-width: 520px; margin: 6px auto 0; }
